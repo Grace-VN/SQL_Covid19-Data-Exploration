@@ -1,4 +1,3 @@
-# SQL_Covid19-Data-Exploration
 # COVID-19 Data Exploration with SQL
 
 ## Overview
