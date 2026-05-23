@@ -82,3 +82,71 @@ OVER (
     PARTITION BY dea.Location
     ORDER BY dea.location, dea.Date
 ) AS RollingPeopleVaccinated
+
+## Common Table Expression (CTE)
+
+```sql
+WITH PopvsVac AS (
+    ...
+)
+SELECT *
+FROM PopvsVac
+```
+
+---
+
+## View Creation
+
+```sql
+CREATE VIEW PercentPopulationVaccinated AS
+SELECT ...
+```
+
+---
+
+## Project Structure
+
+```text
+SQL_Covid19-Data-Exploration/
+│
+├── Covid19_Data_Exploration.sql
+├── README.md
+└── datasets/
+```
+
+---
+
+## Tools & Technologies
+
+- SQL
+- PostgreSQL / SQL Server
+- GitHub
+
+---
+
+## Learning Outcomes
+
+Through this project, I strengthened my ability to:
+
+- Write complex analytical SQL queries
+- Work with large real-world datasets
+- Use SQL for exploratory data analysis
+- Organize reusable SQL workflows
+- Prepare datasets for dashboard visualization
+
+---
+
+## Future Improvements
+
+- Build interactive dashboards using Tableau or Power BI
+- Add time-series trend visualizations
+- Include automated data cleaning scripts
+- Expand analysis with regional comparisons
+
+---
+
+## Author
+
+Quynh Anh Nguyen (Grace)
+
+GitHub: https://github.com/Grace-VN
